@@ -20,6 +20,12 @@ patches-source = "bearinmindcat/morphe-patches"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/maps"
 arch = "arm64-v8a"
 
+[aodNotify]
+app-name = "aodNotify"
+rv-brand = "Pro"
+patches-source = "mwbra130/Retro-Bowl-College"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/jawomo/notification-light-led-aodnotify"
+
 # [Music-Morphe]
 # app-name = "Music"
 # build-mode = "both"
