@@ -11,4 +11,7 @@ Patches: bearinmindcat/morphe-patches/patches-2.10.4.mpp
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.6.3-all.jar  
 Patches: MorpheApp/morphe-patches/patches-2.5.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0)  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0)
+
+Patches: mwbra130/Retro-Bowl-College/patches-0.0.2.mpp  
+[Changelog](https://github.com/mwbra130/Retro-Bowl-College/releases/tag/v0.0.2)  
