@@ -20,11 +20,19 @@ patches-source = "bearinmindcat/morphe-patches"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/maps"
 arch = "arm64-v8a"
 
-[aodNotify]
-app-name = "aodNotify"
-rv-brand = "Pro"
-patches-source = "mwbra130/Retro-Bowl-College"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/jawomo/notification-light-led-aodnotify"
+[Browser]
+app-name = "Browser"
+rv-brand = " "
+patches-source = "https://github.com/XBadFellaX/BadFella-Patches"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/browser-app-com/browser-android-tv-2/"
+arch = "arm-v7a"
+
+
+# [aodNotify]
+# app-name = "aodNotify"
+# rv-brand = "Pro"
+# patches-source = "mwbra130/Retro-Bowl-College"
+# apkmirror-dlurl = "https://www.apkmirror.com/apk/jawomo/notification-light-led-aodnotify"
 
 # [Music-Morphe]
 # app-name = "Music"
