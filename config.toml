@@ -22,7 +22,7 @@ arch = "arm64-v8a"
 
 [Browser]
 app-name = "Browser"
-rv-brand = " "
+rv-brand = ""
 patches-source = "XBadFellaX/BadFella-Patches"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/browser-app-com/browser-android-tv-2/"
 arch = "arm-v7a"
