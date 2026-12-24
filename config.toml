@@ -11,6 +11,7 @@ app-name = "YouTube"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
 arch = "arm64-v8a"
+patches-version = "dev"
 # enable-update-checks = true
 
 [Maps]
